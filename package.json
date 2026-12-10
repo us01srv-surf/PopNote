@@ -4,11 +4,23 @@
   "description": "Desktop notifications for OpenCode permission prompts and questions, over the freedesktop D-Bus notification API",
   "type": "module",
   "license": "MIT",
+  "keywords": ["opencode", "opencode-plugin", "notifications", "libnotify", "linux"],
+  "homepage": "https://github.com/us01srv-surf/PopNote#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/us01srv-surf/PopNote.git"
+  },
+  "bugs": {
+    "url": "https://github.com/us01srv-surf/PopNote/issues"
+  },
   "exports": {
     ".": "./src/index.ts",
     "./tui": "./src/tui.ts"
   },
-  "files": ["src", "README.md", "LICENSE"],
+  "files": ["src", "assets", "README.md", "LICENSE"],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
   "scripts": {
     "test": "node test/notify.test.ts"
   }
