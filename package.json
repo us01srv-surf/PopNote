@@ -1,0 +1,15 @@
+{
+  "name": "opencode-popnote",
+  "version": "0.1.0",
+  "description": "Desktop notifications for OpenCode permission prompts and questions, over the freedesktop D-Bus notification API",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node test/notify.test.ts"
+  }
+}
